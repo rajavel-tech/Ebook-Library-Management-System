@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome • eBook Library</title>
+  <style>
+    body {
+      margin:0; font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #2c1810, #5c3d2e, #a67b5b);
+      color:#fff; min-height:100vh; display:flex; align-items:center; justify-content:center;
+    }
+    .container {
+      text-align:center; max-width:700px; padding:40px;
+      background:rgba(0,0,0,0.55); border-radius:20px; box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    }
+    h1 {
+      font-size:38px; margin-bottom:12px;
+    }
+    p {
+      font-size:18px; color:#f1e6d4; margin-bottom:30px;
+    }
+    .btns {
+      display:flex; flex-wrap:wrap; gap:15px; justify-content:center;
+    }
+    .btn {
+      padding:14px 28px; border-radius:10px; text-decoration:none;
+      font-size:16px; font-weight:600; transition:0.3s;
+    }
+    .btn-login { background:#f4a261; color:#222; }
+    .btn-login:hover { background:#ffb86b; }
+    .btn-register { background:#2a9d8f; color:#fff; }
+    .btn-register:hover { background:#38c7b8; }
+    .btn-library { background:#e76f51; color:#fff; }
+    .btn-library:hover { background:#ff8567; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📚 Welcome to Kalki’s eBook Library</h1>
+    <p>Discover the world of literature, register to get started, or log in if you already have an account.</p>
+    <div class="btns">
+      <a href="{% url 'login' %}" class="btn btn-login">Login</a>
+      <a href="{% url 'signup' %}" class="btn btn-register">Register</a>
+      <a href="{% url 'books:library_home' %}" class="btn btn-library">Go to Library</a>
+    </div>
+  </div>
+</body>
+</html>
